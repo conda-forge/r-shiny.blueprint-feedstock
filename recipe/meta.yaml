@@ -3,7 +3,7 @@
 
 package:
   name: r-shiny.blueprint
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b92dae13388fcb4caf646ebd67050f9860d13522a6f4c54f7764bc62ca4fb6c3
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
